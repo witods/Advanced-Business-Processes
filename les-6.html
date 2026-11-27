@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les 6 · Dossier Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+<style>
+.zoom{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:15px}
+.zoom button{font:inherit;padding:5px 12px;border:1px solid var(--rand);border-radius:8px;background:#fff;color:var(--basis);cursor:pointer}
+.zoom button[aria-pressed="true"]{background:var(--basis);border-color:var(--basis);color:#fff}
+.zoom button:focus-visible,.venster:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+.venster{overflow:auto;max-height:70vh;background:#fff;border:1px solid var(--rand);border-radius:8px}
+.venster img{display:block;width:100%;height:auto;max-width:none}
+.ontbreekt{display:none;margin:0;padding:14px;font-size:15px;color:var(--grijs)}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes · Les 6 van 12</p>
+<h1>Knelpunten en verspilling opsporen</h1>
+<p class="sub">Waar loopt het proces vast, en wat is de echte oorzaak?</p>
+</div>
+
+<section class="les">
+
+<h2>Knelpunten in het as-is model</h2>
+
+<p>Ik nam het as-is model uit les 5 en markeerde elke plek waar tijd of werk verloren gaat. Dat zijn er acht. Het model rust op het traject van Yasmine, en de data in de tabel komen uit haar logboek en uit de gesprekken en de bevraging.</p>
+
+<div class="boomkader" style="background:#fbfaf6;border:1px solid #d1d5db;border-radius:12px;padding:18px;margin:18px 0;overflow-x:auto">
+<p class="lbl" style="margin:0 0 12px;font-size:15px;font-weight:700;color:#4b5563">Figuur: het as-is model met de acht knelpunten gemarkeerd</p>
+<div class="zoom" role="group" aria-label="Zoom van het model">
+<button type="button" data-zoom="passend" aria-pressed="true">Passend</button>
+<button type="button" data-zoom="0.5" aria-pressed="false">50%</button>
+<button type="button" data-zoom="1" aria-pressed="false">100%</button>
+<a href="les-6-knelpunten.drawio.svg" target="_blank" rel="noopener">Open volledig model</a>
+</div>
+<div class="venster" tabindex="0" aria-label="As-is model met knelpunten, scrollbaar">
+<img id="bpmn-img" src="les-6-knelpunten.drawio.svg" alt="As-is BPMN-model van het onthaalproces bij Klimaco met acht rood omkaderde en genummerde knelpunten, die overeenkomen met de nummers in de tabel hieronder." onerror="this.style.display='none';document.getElementById('ontbreekt').style.display='block'">
+<p id="ontbreekt" class="ontbreekt">De afbeelding kon niet geladen worden. Het bronbestand is wel beschikbaar: <a href="les-6-knelpunten.drawio" download>les-6-knelpunten.drawio</a>.</p>
+</div>
+<p class="bijschrift">Rood omkaderd en genummerd: de plekken met verspilling. De nummers komen overeen met de tabel. Bronbestand: <a href="les-6-knelpunten.drawio" download>les-6-knelpunten.drawio</a> (te openen in draw.io).</p>
+</div>
+
+<h2>Tabel van de knelpunten</h2>
+
+<p>Knelpunten 1, 4 en 5 zijn volgens mij de belangrijkste. Voor die drie zocht ik de oorzaak met 5x waarom, en de oorzaak in de tabel is het eindpunt van die redenering. Het knelpunt is telkens het symptoom, de oorzaak staat in een aparte kolom.</p>
+
+<div class="tabel"><table>
+<thead><tr><th>Knelpunt en plek in het model</th><th>Soort verspilling</th><th>Oorzaak</th><th>Categorie</th><th>Bewijs uit de case</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Tablet en bestelwagen zijn niet klaar op de eerste werkdag</strong><br><span style="color:#4b5563;font-size:14px">Plek: Tablet bestellen → Levering (IT); Ingerichte bestelwagen bestellen → inrichting en levering (wagenpark)</span></td><td>Waiting (wachten)</td><td>Het onthaalproces heeft geen vroeg startsignaal en niemand bewaakt het geheel. Bestellen begint pas na de standaardmail van HR, terwijl de levertijd 5 werkdagen (tablet) en 3 weken (wagen) bedraagt.</td><td>Proces</td><td>Logboek: tablet besteld op 30 juni en geleverd op 23 juli; wagen vastgesteld op 24 juni en klaar op 4 augustus. Kevin en Marc geven de levertijden. Marc hoort van een starter pas via de mail van Nadia.</td></tr>
+<tr><td><strong>2. Het getekende contract komt laat bij HR</strong><br><span style="color:#4b5563;font-size:14px">Plek: bezoek hoofdkantoor → Contract indienen (teamleader)</span></td><td>Transportation (transport), Waiting (wachten)</td><td>De overdracht van teamleider naar HR is niet afgesproken: er is geen termijn en geen andere route dan het papieren contract meenemen naar de hoofdzetel.</td><td>Proces</td><td>Logboek: getekend op 5 juni, afgegeven op 18 juni (13 dagen). Dirk bevestigt dat het contract dagen in zijn wagen ligt en dat hij geen tijd heeft voor papierwerk. Nadia: soms pas drie dagen voor de start. Lotte geeft het dezelfde dag door, dus het verschilt per teamleider.</td></tr>
+<tr><td><strong>3. De VCA-opleiding valt na de eerste werkdag</strong><br><span style="color:#4b5563;font-size:14px">Plek: opleidingsmoment (technieker)</span></td><td>Waiting (wachten)</td><td>De VCA wordt pas geregeld nadat HR de mail stuurt en niet afgestemd op de startdatum. Daarbovenop is er één sessie per maand.</td><td>Proces</td><td>Logboek: formulier op 23 juni, sessie op 30 juli. Els: één sessie per maand, bijna vier weken wachten bij een start op de 3de. Jonas: bij een andere werkgever wordt de opleiding betaald vóór de start. De opleidingspartner biedt ook tweewekelijkse sessies en een sessie in huis vanaf vier deelnemers; niemand heeft Els gevraagd wat dat kost.</td></tr>
+<tr><td><strong>4. Niemand bewaakt of alles op dag één klaar is</strong><br><span style="color:#4b5563;font-size:14px">Plek: start van contract → eerste werkdag (technieker); geen stap voor planning</span></td><td>Waiting (wachten)</td><td>Er is geen eigenaar en geen controlemoment voor het geheel. De planners wachten op een bericht van de teamleider dat niemand hen geeft.</td><td>Mensen</td><td>Jonas: niemand wist dat hij kwam, twee uur in de kantine. Een planner: pas inplannen als de teamleider zegt dat alles in orde is. Bevraging (31 van 72): 26% had materiaal op dag één, 39% wist wat er verwacht werd.</td></tr>
+<tr><td><strong>5. De standaardmail is onvolledig</strong><br><span style="color:#4b5563;font-size:14px">Plek: Standaardmail naar IT / wagenpark / preventie (HR)</span></td><td>Defects (fouten)</td><td>De mail is een gekopieerd sjabloon zonder rechten of deadline. Die informatie ligt bij de teamleider.</td><td>Data</td><td>De mail vermeldt naam, functie, depot en startdatum, en verder “graag het nodige doen”. Kevin krijgt nooit volledige informatie. Nadia vergeet soms iemand in kopie.</td></tr>
+<tr><td><strong>6. Rechten worden telkens opnieuw nagevraagd</strong><br><span style="color:#4b5563;font-size:14px">Plek: Rechten FieldPlan en ERP navragen → Reminder sturen → Rechten goed zetten (IT); Gegevens voor rechten sturen (teamleader)</span></td><td>Waiting (wachten), Extra processing (overbewerking)</td><td>De rechten per functie zijn niet vastgelegd, dus IT vraagt ze voor elke starter opnieuw aan de teamleider.</td><td>Data</td><td>Logboek: vraag op 20 juni, reminder op 30 juni, antwoord op 9 juli (19 dagen). Lotte: de rechten zijn voor elke technieker dezelfde. Kevin: bij de laatste vijf telkens dezelfde vraag en hetzelfde antwoord.</td></tr>
+<tr><td><strong>7. Dezelfde gegevens worden meermaals doorgegeven</strong><br><span style="color:#4b5563;font-size:14px">Plek: Persoonsgegevens doorgeven (tankkaart en VCA, technieker)</span></td><td>Extra processing (overbewerking)</td><td>De diensten geven gegevens niet aan elkaar door: de standaardmail bevat enkel naam, functie, depot en startdatum.</td><td>Data</td><td>Yasmine gaf drie keer dezelfde gegevens door, aan HR, Marc en Els. In de bevraging zegt 84% (van 31) dat ze gegevens meermaals moest doorgeven.</td></tr>
+<tr><td><strong>8. De Excel-lijst klopt niet meer</strong><br><span style="color:#4b5563;font-size:14px">Plek: Excel-lijst bijwerken → Bijgewerkte Excel-lijst (HR)</span></td><td>Defects (fouten)</td><td>De lijst is een tool zonder toegangsbeheer of statuscontrole: iedereen kan alles aanpassen en niemand werkt de status bij na het invullen.</td><td>Systemen</td><td>Logboek: bij Yasmine staat sinds 24 juni “VCA: gepland” en “wagen: ok”, nooit aangepast. Nadia: iedereen kan alles aanpassen en er verdween al eens een kolom met startdata.</td></tr>
+</tbody></table></div>
+
+<p>De tabel steunt op één traject, enkele gesprekken en een bevraging waarop 31 van de 72 starters antwoordden (ongeveer 43%). Twee zaken weet ik niet: waarom de wagen ongeveer zes weken nodig had in plaats van de drie die Marc noemt, en wat een extra VCA-sessie kost, want niemand heeft het Els gevraagd.</p>
+
+<h2>Visgraatdiagram van knelpunt 1</h2>
+
+<div class="boomkader">
+<p class="lbl">Figuur: visgraatdiagram van knelpunt 1</p>
+<svg viewBox="0 0 900 580" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" role="group" aria-label="Visgraatdiagram: waarom tablet en bestelwagen niet klaar zijn op de eerste werkdag">
+<line x1="20" y1="290" x2="700" y2="290" stroke="#1b3a34" stroke-width="5"/>
+<rect x="700" y="235" width="200" height="110" rx="14" fill="#1b3a34"/>
+<text x="800" y="275" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Tablet en bestelwagen</text>
+<text x="800" y="295" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">niet klaar op de</text>
+<text x="800" y="315" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">eerste werkdag</text>
+<line x1="230" y1="42" x2="300" y2="290" stroke="#1b3a34" stroke-width="3.5"/>
+<rect x="155" y="8" width="150" height="34" rx="8" fill="#e6efec" stroke="#1b3a34" stroke-width="2"/><text x="230" y="30" font-size="14" font-weight="700" fill="#1f2937" text-anchor="middle">Proces</text>
+<line x1="9" y1="92" x2="244" y2="92" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="12" y="74" font-size="13" fill="#1f2937">Geen startsignaal bij ja of</text>
+<text x="12" y="87" font-size="13" fill="#1f2937">tekenen van het contract</text>
+<line x1="25" y1="150" x2="260" y2="150" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="28" y="132" font-size="13" fill="#1f2937">Contract 13 dagen onderweg</text>
+<text x="28" y="145" font-size="13" fill="#1f2937">naar HR</text>
+<line x1="42" y1="208" x2="277" y2="208" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="45" y="190" font-size="13" fill="#1f2937">Levertijd niet gekoppeld aan</text>
+<text x="45" y="203" font-size="13" fill="#1f2937">de startdatum</text>
+<line x1="58" y1="266" x2="293" y2="266" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="61" y="248" font-size="13" fill="#1f2937">Wagen na ongeveer 6 weken i.p.v. 3,</text>
+<text x="61" y="261" font-size="13" fill="#1f2937">reden onbekend</text>
+<line x1="520" y1="42" x2="590" y2="290" stroke="#3d6a8f" stroke-width="3.5"/>
+<rect x="445" y="8" width="150" height="34" rx="8" fill="#e9f0f6" stroke="#3d6a8f" stroke-width="2"/><text x="520" y="30" font-size="14" font-weight="700" fill="#1f2937" text-anchor="middle">Mensen</text>
+<line x1="299" y1="92" x2="534" y2="92" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="302" y="87" font-size="13" fill="#1f2937">Niemand bewaakt het geheel</text>
+<line x1="315" y1="150" x2="550" y2="150" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="318" y="132" font-size="13" fill="#1f2937">Tablet pas op 30 juni besteld,</text>
+<text x="318" y="145" font-size="13" fill="#1f2937">terwijl dat niet van de rechten afhangt</text>
+<line x1="332" y1="208" x2="567" y2="208" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="335" y="190" font-size="13" fill="#1f2937">Wagenpark hoort van een starter</text>
+<text x="335" y="203" font-size="13" fill="#1f2937">pas via de mail van HR</text>
+<line x1="348" y1="266" x2="583" y2="266" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="351" y="248" font-size="13" fill="#1f2937">Tablet bleef hangen bij de</text>
+<text x="351" y="261" font-size="13" fill="#1f2937">leverancier</text>
+<line x1="230" y1="538" x2="300" y2="290" stroke="#b8862b" stroke-width="3.5"/>
+<rect x="155" y="538" width="150" height="34" rx="8" fill="#fbf3e0" stroke="#b8862b" stroke-width="2"/><text x="230" y="560" font-size="14" font-weight="700" fill="#1f2937" text-anchor="middle">Data en informatie</text>
+<line x1="53" y1="332" x2="288" y2="332" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="56" y="314" font-size="13" fill="#1f2937">Standaardmail zonder rechten</text>
+<text x="56" y="327" font-size="13" fill="#1f2937">of deadline</text>
+<line x1="37" y1="390" x2="272" y2="390" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="40" y="385" font-size="13" fill="#1f2937">Rechten pas na 19 dagen bekend</text>
+<line x1="20" y1="448" x2="255" y2="448" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="23" y="430" font-size="13" fill="#1f2937">Excel toont “wagen: ok” sinds</text>
+<text x="23" y="443" font-size="13" fill="#1f2937">24 juni, terwijl die nog kwam</text>
+<line x1="520" y1="538" x2="590" y2="290" stroke="#9ca3af" stroke-width="3.5"/>
+<rect x="445" y="538" width="150" height="34" rx="8" fill="#f5f7fa" stroke="#9ca3af" stroke-width="2"/><text x="520" y="560" font-size="14" font-weight="700" fill="#1f2937" text-anchor="middle">Systemen</text>
+<line x1="343" y1="332" x2="578" y2="332" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="346" y="314" font-size="13" fill="#1f2937">Alles via losse mails en</text>
+<text x="346" y="327" font-size="13" fill="#1f2937">een Excel-lijst</text>
+<line x1="327" y1="390" x2="562" y2="390" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="330" y="372" font-size="13" fill="#1f2937">Het account werkte wel op</text>
+<text x="330" y="385" font-size="13" fill="#1f2937">de eerste werkdag</text>
+</svg>
+<p class="bijschrift">Gebaseerd op het logboek van Yasmine en de gesprekken uit fragment 4 en 6. In de tak Systemen vind ik weinig bewezen oorzaken: het probleem zit vooral in de volgorde en in wie wat weet.</p>
+</div>
+
+</section>
+
+<div class="voet">
+<span><strong>Vorige:</strong> <a href="les-5.html">Les 5</a></span>
+<span><strong>Volgende:</strong> <a href="les-7.html">Les 7</a></span>
+</div>
+
+</div>
+<script>
+(function(){var img=document.getElementById('bpmn-img'),bt=document.querySelectorAll('.zoom button');
+function zet(z){var w=img.naturalWidth||4592;img.style.width=z==='passend'?'100%':Math.round(w*parseFloat(z))+'px';
+bt.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.zoom===z?'true':'false')})}
+bt.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.zoom)})});})();
+</script>
+</body>
+</html>

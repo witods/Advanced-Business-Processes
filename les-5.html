@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les 5 · Dossier Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+<style>
+.zoom{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.zoom button{font:inherit;font-size:14px;font-weight:600;color:var(--basis);background:#fff;border:2px solid var(--basis);border-radius:8px;padding:4px 12px;cursor:pointer}
+.zoom button[aria-pressed="true"]{background:var(--basis);color:#fff}
+.zoom button:focus-visible,.zoom a:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+.zoom a{font-size:14px;margin-left:auto}
+.venster{overflow:auto;max-height:75vh;background:#fff;border:1px solid var(--rand);border-radius:8px}
+.venster img{display:block;max-width:none;width:100%;height:auto}
+.ontbreekt{display:none;margin:0;padding:14px;font-size:15px}
+@media print{.zoom{display:none}.venster{overflow:visible;max-height:none;border:0}.venster img{width:100% !important}}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes · Les 5 van 12</p>
+<h1>Processen modelleren met BPMN</h1>
+<p class="sub">Hoe loopt het onthaal vandaag echt, van “ja” tot zelfstandig inzetbaar?</p>
+</div>
+
+<section class="les">
+
+<h2>As-is BPMN-model</h2>
+
+<div class="boomkader" style="background:#fbfaf6;border:1px solid #d1d5db;border-radius:12px;padding:18px;margin:18px 0;overflow-x:auto">
+<p class="lbl" style="margin:0 0 12px;font-size:15px;font-weight:700;color:#4b5563">Figuur: het as-is aanwervingsproces van Klimaco in BPMN</p>
+<div class="zoom" role="group" aria-label="Zoom van het model">
+<button type="button" data-zoom="passend" aria-pressed="true">Passend</button>
+<button type="button" data-zoom="0.5" aria-pressed="false">50%</button>
+<button type="button" data-zoom="1" aria-pressed="false">100%</button>
+<a href="les-5-bpmn.svg" target="_blank" rel="noopener">Open volledig model</a>
+</div>
+<div class="venster" tabindex="0" aria-label="BPMN-model, scrollbaar">
+<img id="bpmn-img" src="les-5-bpmn.svg" alt="As-is BPMN-model van het aanwervingsproces bij Klimaco, met zes lanes: technieker, teamleader, HR, IT, wagenpark en preventie. Het model start bij het ja van Yasmine, splitst na het contract in parallelle voorbereidingen en eindigt bij zelfstandig inzetbaar." onerror="this.style.display='none';document.getElementById('ontbreekt').style.display='block'">
+<p id="ontbreekt" class="ontbreekt">De afbeelding kon niet geladen worden. Het bronbestand is wel beschikbaar: <a href="les-5-bpmn.drawio" download>les-5-bpmn.drawio</a>.</p>
+</div>
+<p class="bijschrift">Klok-events tonen waarop gewacht wordt. Elke lane is een rol, geen persoon. Bronbestand: <a href="les-5-bpmn.drawio" download>les-5-bpmn.drawio</a> (te openen in draw.io).</p>
+</div>
+
+<h2>Toelichting bij het model</h2>
+
+<p>Het model toont hoe de aanwerving van Yasmine bij Klimaco vandaag verloopt, op basis van het logboek (fragment 5) en de interviews (fragment 4). Het proces loopt over zes rollen: technieker, teamleader, HR, IT, wagenpark en preventie. Het eindpunt volgt mijn SIPOC uit les 3: niet de eerste werkdag, maar het moment waarop de technieker zelfstandig kan werken.</p>
+
+<h3>Contract</h3>
+<p>De teamleader stelt het contract op en Yasmine tekent het op het depot. Daarna wacht het contract tot de teamleader het meebrengt naar het hoofdkantoor. Pas dan start de administratie, en dat is de eerste wachttijd.</p>
+
+<h3>Parallelle voorbereidingen</h3>
+<p>HR voert de medewerker in bij het sociaal secretariaat, werkt de Excel-lijst bij en stuurt een standaardmail naar IT, wagenpark en preventie. Vanaf dan lopen vier sporen naast elkaar:</p>
+<ul>
+<li><strong>Account en rechten:</strong> IT maakt het account aan en vraagt de teamleader welke rechten nodig zijn in FieldPlan en het ERP. Die vraag blijft liggen, tot IT een reminder stuurt.</li>
+<li><strong>Tablet:</strong> IT bestelt die en wacht op de levering.</li>
+<li><strong>Tankkaart en bestelwagen:</strong> het wagenpark vraagt de gegevens voor de tankkaart en zoekt een ingerichte bestelwagen. Is er geen vrij, dan wordt er een besteld en moet de inrichting en levering worden afgewacht.</li>
+<li><strong>VCA:</strong> preventie stuurt een formulier, schrijft de technieker in en wacht op de eerstvolgende opleidingssessie.</li>
+</ul>
+
+<div class="kader goud">
+<p class="lbl">Wat het model laat zien</p>
+<p><strong>De eerste werkdag is niet het einde van het proces.</strong> Op die dag werkt het account, maar de rechten zijn nog niet goedgezet en tablet, bestelwagen en VCA ontbreken nog. Yasmine rijdt daarom mee met haar peter. In de Excel-lijst staat intussen nog “VCA: gepland” en “wagen: ok”, terwijl dat niet klopt. Daarom laat ik het proces pas eindigen als alle voorbereidingen klaar zijn en ze zelfstandig kan werken.</p>
+</div>
+
+<h3>Wachttijden</h3>
+<p>De klok-events tonen waarop gewacht wordt. Ik zet er geen duur bij, omdat het model op één case (Yasmine) berust. In deze case wordt vooral gewacht op een andere afdeling (het antwoord van de teamleader, de VCA-sessie), op de leverancier (tablet, bestelwagen) of op het bezoek aan het hoofdkantoor. Dat zijn overdrachten, geen werkzaamheden.</p>
+
+</section>
+
+<div class="voet">
+<span><strong>Vorige:</strong> <a href="les-4.html">Les 4</a></span>
+<span><strong>Volgende:</strong> <a href="les-6.html">Les 6</a></span>
+</div>
+
+</div>
+
+<script>
+(function(){
+var img=document.getElementById('bpmn-img');
+var knoppen=document.querySelectorAll('.zoom button');
+function zet(f){
+if(f==='passend'){img.style.width='100%';}
+else{img.style.width=Math.round((img.naturalWidth||4600)*parseFloat(f))+'px';}
+for(var i=0;i<knoppen.length;i++){knoppen[i].setAttribute('aria-pressed',knoppen[i].getAttribute('data-zoom')===f?'true':'false');}
+}
+for(var i=0;i<knoppen.length;i++){knoppen[i].addEventListener('click',function(){zet(this.getAttribute('data-zoom'));});}
+})();
+</script>
+</body>
+</html>

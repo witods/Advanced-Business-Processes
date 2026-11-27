@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier · Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes</p>
+<h1>Dossier van Wito</h1>
+<p class="sub">Case Klimaco: van probleemstelling tot advies</p>
+</div>
+
+<h2>Lessen</h2>
+<p id="stand"></p>
+<ul class="lessen" id="lessen"></ul>
+<noscript><p>Zet JavaScript aan om de lijst met lessen te zien, of open de lessen rechtstreeks: les-1.html, les-2.html, enzovoort.</p></noscript>
+
+</div>
+
+<script>
+/* ======================================================================
+   Enige plek om aan te passen: de lijst met lessen.
+   - titel: de titel van de les (leeg laten tot ze bekend is)
+   - klaar: true zodra les-N.html in de map staat
+   ====================================================================== */
+var LESSEN = [
+  { titel: "Van IT’er naar business consultant",           klaar: true  },
+  { titel: "Gestructureerd denken: het probleem kaderen",  klaar: true  },
+  { titel: "De organisatie en haar processen begrijpen",   klaar: true },
+    { titel: "Informatie verzamelen bij de klant", klaar: true },
+    { titel: "Processen modelleren met BPMN", klaar: true },
+    { titel: "Knelpunten en verspilling opsporen", klaar: true },
+    { titel: "", klaar: false },
+    { titel: "", klaar: false },
+    { titel: "", klaar: false },
+    { titel: "", klaar: false },
+    { titel: "", klaar: false },
+    { titel: "", klaar: false },
+];
+
+(function () {
+  var lijst = document.getElementById("lessen");
+  var klaar = 0;
+  LESSEN.forEach(function (les, i) {
+    var nr = i + 1;
+    var li = document.createElement("li");
+    var inhoud = '<span class="nr">Les ' + nr + '</span>' +
+                 (les.titel ? '<span class="naam">' + les.titel + '</span>' : '');
+    if (les.klaar) {
+      klaar++;
+      li.className = "les-item klaar";
+      li.innerHTML = '<a href="les-' + nr + '.html">' + inhoud + '</a>';
+    } else {
+      li.className = "les-item";
+      li.innerHTML = inhoud;
+    }
+    lijst.appendChild(li);
+  });
+  document.getElementById("stand").textContent =
+    klaar + " van " + LESSEN.length + " lessen klaar.";
+})();
+</script>
+</body>
+</html>

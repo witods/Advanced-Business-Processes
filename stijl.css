@@ -1,0 +1,97 @@
+/* ABP-dossier · gedeeld designsysteem. Pas kleuren hier aan, niet in de pagina's. */
+
+:root{
+  /* basis en accent */
+  --basis:#1b3a34; --basis-l:#e6efec;
+  --goud:#b8862b; --goud-d:#7d5a14; --goud-l:#fbf3e0;
+  /* rollen: case en AI-hoek */
+  --case:#3d6a8f; --case-d:#2c506c; --case-l:#e9f0f6;
+  --ai:#7a4fa3; --ai-d:#5b3a7e; --ai-l:#f2ecf8;
+  /* neutraal */
+  --ink:#1f2937; --grijs:#4b5563; --rand:#d1d5db; --lijn:#9ca3af; --rij:#f5f7fa; --papier:#fbfaf6;
+  --hero-sub:#e3ece9; --hero-lbl:#e0c27a;
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+.pagina{max-width:900px;margin:0 auto;padding:24px 18px 56px}
+.pagina p,.pagina li{max-width:74ch}
+a{color:var(--case-d)}
+a:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+
+/* koppen: korte gouden streep onder H2 */
+h2{position:relative;font-size:24px;line-height:1.25;color:var(--basis);margin:44px 0 16px;padding-bottom:12px}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:48px;height:4px;background:var(--goud);border-radius:2px}
+h3{font-size:19px;color:var(--basis);margin:26px 0 6px}
+
+/* hero */
+.hero{background:var(--basis);color:#fff;padding:38px 32px;border-radius:14px;margin-bottom:28px}
+.hero .lbl{margin:0 0 8px;font-size:14px;font-weight:600;color:var(--hero-lbl)}
+.hero h1{margin:0 0 10px;font-size:30px;line-height:1.2;color:#fff}
+.hero .sub{margin:0;font-size:18px;color:var(--hero-sub)}
+
+/* kaders: gekleurde balk bovenaan, fijne rand rondom */
+.kader{--k:var(--lijn);--kl:var(--rij);--kd:var(--grijs);background:var(--kl);border:1px solid var(--rand);border-top:5px solid var(--k);border-radius:10px;padding:18px 22px;margin:24px 0}
+.kader .lbl{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--kd)}
+.kader>:last-child{margin-bottom:0}
+.kader.goud{--k:var(--goud);--kl:var(--goud-l);--kd:var(--goud-d)}
+.kader.case{--k:var(--case);--kl:var(--case-l);--kd:var(--case-d)}
+.kader.ai{--k:var(--ai);--kl:var(--ai-l);--kd:var(--ai-d)}
+
+/* bouwsteen voor het dossier */
+.bouwsteen{background:#fff;border:2px solid var(--basis);border-radius:10px;padding:18px 22px;margin:28px 0}
+.bouwsteen .lbl{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--basis)}
+.bouwsteen .titel{margin:0 0 10px;font-size:19px;font-weight:700;color:var(--basis)}
+.bouwsteen>:last-child{margin-bottom:0}
+
+/* tabellen: lichte opmaak */
+.tabel{overflow-x:auto;margin:10px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{padding:10px;text-align:left;color:var(--basis);border-bottom:2px solid var(--basis)}
+td{padding:9px 10px;vertical-align:top;border-bottom:1px solid var(--rand)}
+
+/* figuur: proces in één beeld */
+.figuur{background:var(--papier);border:1px solid var(--rand);border-radius:12px;padding:18px;margin:18px 0}
+.figuur .lbl{margin:0 0 12px;font-size:15px;font-weight:700;color:var(--grijs)}
+.rij{display:flex;flex-wrap:wrap;align-items:stretch;gap:4px}
+.vak{flex:1 1 120px;min-width:120px;border-radius:10px;padding:12px;text-align:center}
+.vak .k{margin:0 0 4px;font-size:13px;font-weight:700}
+.vak .t{margin:0;font-size:15px;font-weight:700}
+.vak.goud{background:var(--goud-l);border:2px solid var(--goud);color:var(--goud-d)}
+.vak.basis{background:var(--basis);border:2px solid var(--basis);color:#fff}
+.pijl{flex:0 0 auto;align-self:center;font-size:28px;color:var(--goud);padding:0 6px}
+.baan{flex:3 1 280px;min-width:240px;border:2px solid var(--basis);border-radius:10px;overflow:hidden;background:#fff}
+.baan .kop{margin:0;background:var(--basis);color:#fff;padding:6px 10px;font-size:13px;font-weight:700}
+.baan .l{display:flex;border-bottom:1px dashed var(--lijn)}
+.baan .afd{flex:0 0 110px;background:var(--basis-l);padding:8px;font-size:13px;font-weight:700;color:var(--basis)}
+.baan .st{flex:1;padding:8px 10px;font-size:14px}
+.baan .let{margin:0;padding:2px 10px;font-size:12px;color:var(--goud-d);background:var(--goud-l)}
+.eigenaar{margin:10px 0 0;border-top:3px solid var(--basis);padding-top:8px;text-align:center;font-size:14px}
+
+/* voetnavigatie */
+.voet{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--rand);padding-top:14px;margin-top:40px;font-size:15px;color:var(--grijs)}
+
+/* menu (index) */
+.lessen{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.lessen li{max-width:none}
+.les-item{border:1px solid var(--rand);border-top:5px solid var(--rand);border-radius:10px;padding:14px 18px;color:var(--grijs)}
+.les-item .nr{display:block;font-size:13px;font-weight:600}
+.les-item .naam{display:block;font-size:17px;font-weight:700}
+.les-item.klaar{border-top-color:var(--goud);padding:0}
+.les-item.klaar a{display:block;padding:14px 18px;color:var(--basis);text-decoration:none}
+.les-item.klaar a:hover .naam{text-decoration:underline}
+.les-item.klaar a:focus-visible{outline-offset:-3px}
+
+@media print{
+  .pagina{max-width:none;padding:0}
+  .hero,.kader,.vak,.baan .kop,.baan .afd,.baan .let,.les-item{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  h2{break-after:avoid}
+  .kader,.bouwsteen,.figuur,.tabel,tr{break-inside:avoid}
+  .les{break-before:page}
+}
+
+/* issue tree: de figuur zelf is een inline svg in de lespagina */
+.boomkader{background:var(--papier);border:1px solid var(--rand);border-radius:12px;padding:18px;margin:18px 0;overflow-x:auto}
+.boomkader .lbl{margin:0 0 12px;font-size:15px;font-weight:700;color:var(--grijs)}
+.boomkader svg{display:block;min-width:760px;width:100%;height:auto}
+.boomkader .bijschrift{margin:12px 0 0;font-size:14px;color:var(--grijs)}
