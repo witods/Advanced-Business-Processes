@@ -15,7 +15,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
 .pagina{max-width:900px;margin:0 auto;padding:24px 18px 56px}
-.pagina p,.pagina li{max-width:74ch}
+
 a{color:var(--case-d)}
 a:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
 

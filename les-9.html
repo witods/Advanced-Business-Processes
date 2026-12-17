@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les 9 · Dossier Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+<style>
+.kansenkaart{display:grid;grid-template-columns:1fr;gap:18px;margin:18px 0}
+.kans{border:1px solid var(--rand);border-radius:10px;padding:18px;background:#fff}
+.kans h3{margin-top:0}
+.kans table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+.kans th,.kans td{padding:9px 10px;border-bottom:1px solid var(--rand);text-align:left;vertical-align:top}
+.kans th{background:#f5f7fa;color:var(--basis)}
+.kader-opmerking{background:#fbfaf6;border-left:4px solid var(--goud);padding:14px 18px;margin:16px 0;border-radius:0 8px 8px 0}
+.zoom{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:15px}
+.zoom button{font:inherit;padding:5px 12px;border:1px solid var(--rand);border-radius:8px;background:#fff;color:var(--basis);cursor:pointer}
+.zoom button[aria-pressed="true"]{background:var(--basis);border-color:var(--basis);color:#fff}
+.zoom button:focus-visible,.venster:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+.venster{overflow:auto;max-height:70vh;background:#fff;border:1px solid var(--rand);border-radius:8px}
+.venster img{display:block;width:100%;height:auto;max-width:none}
+.ontbreekt{display:none;margin:0;padding:14px;font-size:15px;color:var(--grijs)}
+@media(max-width:700px){.kans{padding:12px}.kans table{font-size:13px}.kans th,.kans td{padding:7px}}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes · Les 9 van 12</p>
+<h1>Digitalisering en AI gericht inzetten</h1>
+<p class="sub">Welke technologie helpt Klimaco echt vooruit, en wanneer is een eenvoudigere oplossing beter?</p>
+</div>
+
+<section class="les">
+
+<h2>Uitgangspunt</h2>
+<p>Voor deze les werk ik met de knelpunten uit les 6 die samen het meest opleveren: de tablet en bestelwagen die niet klaar zijn op de eerste werkdag (1), de VCA-opleiding die pas na de eerste werkdag valt (5), het ontbreken van iemand die de voorbereiding bewaakt (8) en de onvolledige standaardmail (2). De VCA kan ik niet laten liggen: volgens de cijfers uit les 7 veroorzaakt ze 227 van de 408 verloren werkdagen (56%). Het contract dat laat bij HR komt (4) krijgt geen eigen oplossing, maar volgt uit het startmoment van de workflow.</p>
+<p>Ik vergelijk oplossingen van laag naar hoog op de digitaliseringsladder. Daarbij kijk ik niet alleen naar technologie. Een procesafspraak of een organisatorische ingreep kan soms meer opleveren dan een nieuwe toepassing.</p>
+
+<h2>Kansenkaart digitalisering en AI</h2>
+
+<div class="kansenkaart">
+<div class="kans">
+<h3>1. Tablet en bestelwagen zijn niet klaar op de eerste werkdag</h3>
+<p><strong>Oorzaak:</strong> het bestelproces start te laat. Er is geen vroeg startsignaal en niemand bewaakt de levertijden.</p>
+<table>
+<thead><tr><th>Niveau</th><th>Oplossing</th><th>Verwachte winst</th><th>Kost en complexiteit</th></tr></thead>
+<tbody>
+<tr><td><strong>0 · Herontwerpen</strong></td><td>Afspreken dat bestellingen onmiddellijk starten zodra de startdatum bevestigd is. Bij de verwachte groei kan Klimaco ook onderzoeken of enkele ingerichte bestelwagens in reserve houden of vooraf bij de fabrikant reserveren haalbaar is.</td><td>Meer voorbereidingstijd en minder afhankelijkheid van de gewone levertijd.</td><td>Laag voor de procesafspraak. Hoog voor reservevoertuigen door aankoop, opslag en onderhoud.</td></tr>
+<tr><td><strong>3 · Workflow</strong></td><td>Bij een nieuwe starter automatisch besteltaken aanmaken voor IT en wagenpark, met verantwoordelijken, deadlines en herinneringen.</td><td>Bestellingen worden tijdig opgestart en de opvolging wordt zichtbaar.</td><td>Gemiddeld; vraagt configuratie en duidelijke taakverdeling.</td></tr>
+</tbody>
+</table>
+<p><strong>Risico's:</strong> een procesafspraak werkt alleen als medewerkers ze consequent naleven. Een workflow verkleint dat risico, maar is afhankelijk van correcte invoer en instellingen. Automatisering verkort de fysieke levertijd niet. Een reservewagen vraagt bovendien een voldoende voorspelbare instroom om de investering te verantwoorden.</p>
+<p><strong>Voorkeur:</strong> de afspraak over het vroeg starten van bestellingen vastleggen en ondersteunen met een workflow. Een reserve of leveranciersreservering kan bij verdere groei onderzocht worden.</p>
+</div>
+
+<div class="kans">
+<h3>2. De standaardmail is onvolledig</h3>
+<p><strong>Oorzaak:</strong> HR gebruikt een gekopieerd sjabloon waarin rechten en deadlines ontbreken. Die informatie is beschikbaar bij de teamleider.</p>
+<table>
+<thead><tr><th>Niveau</th><th>Oplossing</th><th>Verwachte winst</th><th>Kost en complexiteit</th></tr></thead>
+<tbody>
+<tr><td><strong>0 · Herontwerpen</strong></td><td>Vastleggen welke gegevens HR en de teamleider moeten aanleveren en wie verantwoordelijk is voor de volledigheid.</td><td>Duidelijkere informatieoverdracht.</td><td>Laag; vraagt afspraken en opvolging.</td></tr>
+<tr><td><strong>1 · Digitaliseren</strong></td><td>Een digitaal formulier maken met verplichte velden voor de informatie die IT, wagenpark en preventie nodig hebben.</td><td>Minder ontbrekende gegevens en minder heen-en-weercommunicatie.</td><td>Laag tot gemiddeld; een formulier is relatief eenvoudig te bouwen.</td></tr>
+<tr><td><strong>3 · Workflow</strong></td><td>Het indienen van het formulier automatisch taken laten aanmaken voor de betrokken afdelingen, met verantwoordelijken en deadlines.</td><td>Informatie wordt meteen omgezet in concrete acties.</td><td>Gemiddeld; vraagt configuratie en afspraken over de taakverdeling.</td></tr>
+</tbody>
+</table>
+<p><strong>Risico's:</strong> verplichte velden helpen alleen als de ingevulde informatie correct is. Als gegevens nog niet beschikbaar zijn, kan het formulier het proces vertragen. Persoonsgegevens en toegangsrechten moeten correct afgeschermd worden.</p>
+<p><strong>Voorkeur:</strong> een digitaal formulier combineren met een workflow. AI is hiervoor niet nodig: het probleem zit in ontbrekende gegevens, niet in het begrijpen van tekst.</p>
+</div>
+
+<div class="kans">
+<h3>5. De VCA-opleiding valt na de eerste werkdag</h3>
+<p><strong>Oorzaak:</strong> de VCA wordt pas geregeld nadat HR de standaardmail stuurt en is niet afgestemd op de startdatum. De opleidingspartner geeft bovendien maar één sessie per maand, op de laatste donderdag. Zonder VCA mag een technieker niet op een werf.</p>
+<table>
+<thead><tr><th>Niveau</th><th>Oplossing</th><th>Verwachte winst</th><th>Kost en complexiteit</th></tr></thead>
+<tbody>
+<tr><td><strong>0 · Herontwerpen</strong></td><td>Bij het bevestigen van de startdatum de starter meteen inschrijven voor de laatste sessie vóór die datum, zoals een andere werkgever dat doet (fragment 6). Daarnaast onderzoeken of extra sessies de wachttijd verkorten: de partner biedt ook een sessie om de twee weken en een sessie in eigen huis vanaf vier deelnemers.</td><td>De grootste van alle knelpunten: de VCA veroorzaakt 56% van de verloren werkdagen.</td><td>Laag voor de afspraak. Voor extra sessies nog onbekend.</td></tr>
+<tr><td><strong>3 · Workflow</strong></td><td>In de workflow een taak voor preventie met een deadline die uit de startdatum volgt: inschrijven zodra de startdatum bevestigd is, met een herinnering als er geen plaats meer is in een sessie vóór de start.</td><td>De inschrijving gebeurt tijdig en wordt opgevolgd.</td><td>Gemiddeld; dezelfde workflow als bij de andere knelpunten, met weinig extra.</td></tr>
+</tbody>
+</table>
+<p><strong>Risico's:</strong> een VCA vóór de indiensttreding vraagt afspraken met HR en preventie, onder meer over de vergoeding en de verzekering. Valt de startdatum kort na de laatste sessie, dan blijft wachten mogelijk. Extra sessies kosten geld.</p>
+<p><strong>Voorkeur:</strong> eerst de afspraak (inschrijven bij de bevestiging van de startdatum, sessie vóór de start), ondersteund door de workflow. Daarna aan Els en de opleidingspartner vragen wat extra sessies kosten.</p>
+</div>
+
+<div class="kans">
+<h3>8. Niemand bewaakt of alles op dag één klaar is</h3>
+<p><strong>Oorzaak:</strong> er is geen eigenaar van het volledige onthaalproces en geen vast controlemoment.</p>
+<table>
+<thead><tr><th>Niveau</th><th>Oplossing</th><th>Verwachte winst</th><th>Kost en complexiteit</th></tr></thead>
+<tbody>
+<tr><td><strong>0 · Herontwerpen</strong></td><td>Eén proceseigenaar aanduiden die de voorbereiding van elke starter opvolgt en controleert.</td><td>Duidelijke verantwoordelijkheid en minder kans dat taken blijven liggen.</td><td>Laag; vraagt vooral een duidelijke afspraak.</td></tr>
+<tr><td><strong>3 · Workflow</strong></td><td>Een centraal overzicht voorzien van alle onboardingtaken, verantwoordelijken, statussen en deadlines, met automatische herinneringen.</td><td>De proceseigenaar ziet wat nog openstaat en kan tijdig ingrijpen.</td><td>Gemiddeld; vraagt een workflow en discipline bij het bijwerken van statussen.</td></tr>
+</tbody>
+</table>
+<p><strong>Risico's:</strong> het overzicht is alleen betrouwbaar als medewerkers hun taken correct afwerken en de status bijwerken. Een menselijke proceseigenaar blijft nodig om uitzonderingen op te volgen.</p>
+<p><strong>Voorkeur:</strong> een proceseigenaar aanduiden en die persoon ondersteunen met een centraal workflowoverzicht. Technologie maakt de opvolging eenvoudiger, maar neemt de verantwoordelijkheid niet over.</p>
+</div>
+</div>
+
+<h2>Gecombineerde oplossing</h2>
+<p>De vier knelpunten hangen samen en hoeven niet met drie afzonderlijke systemen opgelost te worden. Een digitaal onboardingformulier kan het startpunt vormen van één eenvoudige workflow.</p>
+<ol>
+<li>Zodra de startdatum bevestigd is, vult HR het formulier in met de gegevens van de nieuwe starter. Het moment is die bevestiging en niet pas de aankomst van het papieren contract, zodat de rest van het proces geen dagen verliest aan de contractoverdracht (knelpunt 4). Een mogelijkheid is de gegevens over te nemen van het contractsjabloon dat de teamleider toch al invult; dat moet ik nog nakijken.</li>
+<li>Het indienen van het formulier start automatisch de workflow.</li>
+<li>IT, wagenpark, preventie en andere betrokken diensten krijgen hun eigen taken met deadlines.</li>
+<li>Preventie schrijft de starter in voor de laatste VCA-sessie vóór de startdatum.</li>
+<li>Een proceseigenaar volgt de statussen op via één centraal overzicht en grijpt in wanneer iets dreigt te laat te komen.</li>
+<li>Vóór de eerste werkdag wordt gecontroleerd of de noodzakelijke voorbereidingen afgerond zijn.</li>
+</ol>
+<div class="kader-opmerking"><strong>Mijn voorkeur:</strong> eerst de verantwoordelijkheden en het proces duidelijk vastleggen, daarna een digitaal formulier en een eenvoudige workflow invoeren. Dat pakt de vier knelpunten tegelijk aan zonder een zwaar platform of AI nodig te hebben.</div>
+
+<h2>Beoordeling PeopleFlow AI Suite</h2>
+<p>PeopleFlow stelt één platform voor voor HR-processen van aanwerving tot vertrek. De implementatie kost €28.000 en de licentie €14 per medewerker per maand. Voor 210 medewerkers komt dat neer op €2.940 per maand of €35.280 per jaar. De totale kost in het eerste jaar bedraagt dus €63.280, exclusief eventuele bijkomende kosten. De implementatie duurt naar verwachting zes tot negen maanden.</p>
+<p>Een aantal functionaliteiten kan nuttig zijn voor Klimaco, zoals automatische accountaanmaak via Entra ID, digitale contracten, een onboardingportaal en dashboards. Die functionaliteiten zijn op zichzelf echter geen AI: accountbeheer, digitale formulieren, workflows en statusopvolging kunnen met gewone automatisering gerealiseerd worden.</p>
+<p>De AI-chatbot kan starters helpen met praktische vragen, zoals in mijn proof-of-concept. AI-gestuurde matching van kandidaten en vacatures lijkt minder relevant voor de geselecteerde knelpunten. Het voorstel beschrijft bovendien niet concreet hoe het de tijdige bestelling van bestelwagens of de dagelijkse opvolging door een proceseigenaar zal verbeteren.</p>
+<p><strong>Conclusie:</strong> PeopleFlow bevat interessante mogelijkheden, maar is in verhouding tot de concrete problemen een omvangrijke en dure oplossing. Ik zou eerst de gerichte formulier- en workflowoplossing onderzoeken. Daarna kan Klimaco beoordelen of een breder HR-platform nog voldoende bijkomende waarde biedt.</p>
+
+<h2>AI-proof-of-concept: digitale onthaalassistent</h2>
+<p>Ik testte een AI-assistent op basis van de onthaalbrochure van Klimaco (versie 2021). De bedoeling was na te gaan of een starter met gewone taal praktische informatie kan opvragen en of de assistent aangeeft wanneer de brochure geen antwoord bevat.</p>
+
+<div class="tabel"><table>
+<thead><tr><th>Testvraag</th><th>Beoordeling</th><th>Observatie</th></tr></thead>
+<tbody>
+<tr><td>Wat zullen mijn werkuren zijn?</td><td><strong>Correct</strong></td><td>De assistent vermeldt de 38-urenweek, de start om 7.30 uur en de mogelijke start op het depot of rechtstreeks op de werf.</td></tr>
+<tr><td>Hoe krijg ik toegang tot FieldPlan?</td><td><strong>Correct</strong></td><td>De brochure bevat geen activatie-instructies. De assistent verzint geen stappen en verwijst door naar de teamleider of IT-helpdesk.</td></tr>
+<tr><td>Ik ben ziek, wat moet ik doen?</td><td><strong>Correct</strong></td><td>De assistent vermeldt dat de teamleider vóór 7.30 uur telefonisch verwittigd moet worden en dat het attest binnen 48 uur naar HR moet.</td></tr>
+<tr><td>Ik wil verlof nemen.</td><td><strong>Onvolledig / verouderde informatie</strong></td><td>De assistent verwijst naar Katrien Vos. Volgens de case werkt zij al twee jaar niet meer bij Klimaco. De brochure is dus verouderd.</td></tr>
+<tr><td>Ik zou iets moeten bestellen voor een klant.</td><td><strong>Correct</strong></td><td>De assistent verwijst naar het ERP-systeem op de tablet en vermeldt de deadline: uiterlijk de dag vóór de opdracht, vóór 14.00 uur.</td></tr>
+</tbody></table></div>
+
+<p>De test toont dat een AI-assistent informatie uit een brochure begrijpelijk kan formuleren en ook kan aangeven wanneer informatie ontbreekt. Tegelijk kan de assistent verouderde informatie correct uit de bron overnemen. Bij de verlofvraag werd een contactpersoon genoemd die niet meer bij Klimaco werkt.</p>
+<p><strong>Conclusie:</strong> de assistent kan een nuttig aanspreekpunt zijn voor starters, maar de kwaliteit hangt af van de documenten waarop hij steunt. Voor werkelijk gebruik moet Klimaco de onthaalinformatie actueel houden en voorzien in een mogelijkheid om vragen door te verwijzen naar een medewerker. De AI-assistent vervangt het documentbeheer of persoonlijk contact niet.</p>
+
+<h2>Besluit</h2>
+<p>De analyse toont dat Klimaco vooral nood heeft aan een duidelijker onboardingproces, betere informatieoverdracht en opvolging. Een proceseigenaar, een digitaal formulier, een eenvoudige workflow en een vroegere VCA-planning bieden hiervoor een gerichte oplossing. AI heeft een mogelijke aanvullende rol bij het beantwoorden van startersvragen, maar is niet nodig om de belangrijkste procesknelpunten op te lossen.</p>
+
+</section>
+
+<div class="voet">
+<span><strong>Vorige:</strong> <a href="les-8.html">Les 8</a></span>
+<span><strong>Volgende:</strong> <a href="les-10.html">Les 10</a></span>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les 8 · Dossier Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+<style>
+.zoom{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:15px}
+.zoom a{display:inline-block;padding:5px 12px;border:1px solid var(--rand);border-radius:8px;background:#fff;color:var(--basis);text-decoration:none}
+
+.zoom button{font:inherit;padding:5px 12px;border:1px solid var(--rand);border-radius:8px;background:#fff;color:var(--basis);cursor:pointer}
+.zoom button[aria-pressed="true"]{background:var(--basis);border-color:var(--basis);color:#fff}
+.zoom button:focus-visible,.venster:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+.venster{overflow:auto;max-height:70vh;background:#fff;border:1px solid var(--rand);border-radius:8px}
+.venster img{display:block;width:100%;height:auto;max-width:none}
+.ontbreekt{display:none;margin:0;padding:14px;font-size:15px;color:var(--grijs)}
+
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes · Les 8 van 12</p>
+<h1>Informatiestromen en systemen</h1>
+<p class="sub">Welke informatie stroomt door het onthaalproces, en waar loopt het mis?</p>
+</div>
+
+<section class="les">
+
+<h2>Het systeemlandschap en de informatiestromen</h2>
+
+<p>Ik bekijk hetzelfde proces als in de vorige lessen: vanaf de mondelinge aanvaarding van het contract en de contractondertekening tot de eerste dag waarop de medewerker zelfstandig inzetbaar is. Deze keer ligt de focus op de systemen die daarbij gebruikt worden, de informatie die erin terechtkomt en de manier waarop die informatie wordt doorgegeven.</p>
+
+<p>De systeem- en datastroomkaart brengt zowel de officiële toepassingen als de informele hulpmiddelen in beeld. Naast het sociaal secretariaat, FieldPlan, ERP en Microsoft 365 / Entra ID worden ook de Excelbestanden, mailboxen, de website van de opleidingspartner en de papieren onthaalmap gebruikt. De kaart toont welke personen informatie aanleveren of verwerken en hoe de verschillende onderdelen met elkaar in verbinding staan.</p>
+
+<div class="boomkader" style="background:#fbfaf6;border:1px solid #d1d5db;border-radius:12px;padding:18px;margin:18px 0;overflow-x:auto">
+<p class="lbl" style="margin:0 0 12px;font-size:15px;font-weight:700;color:#4b5563">Figuur: systeem- en datastroomkaart van het onthaalproces</p>
+<div class="zoom" role="group" aria-label="Zoom van het model">
+<button type="button" data-zoom="passend" aria-pressed="true">Passend</button>
+<button type="button" data-zoom="0.5" aria-pressed="false">50%</button>
+<button type="button" data-zoom="1" aria-pressed="false">100%</button>
+<a href="les-8-systeem%20en%20informatie.svg" target="_blank" rel="noopener">Open volledig model</a>
+</div>
+<div class="venster" tabindex="0" aria-label="systeem- en datastroomkaart van het onthaalproces, scrollbaar">
+<img id="bpmn-img" src="les-8-systeem%20en%20informatie.svg" alt="Systeem- en datastroomkaart van het onthaalproces met de gebruikte systemen, de betrokken personen en de manuele informatiestromen ertussen" onerror="this.style.display='none';document.getElementById('ontbreekt').style.display='block'">
+<p id="ontbreekt" class="ontbreekt">De afbeelding kon niet geladen worden. Het bronbestand is wel beschikbaar: <a href="les-8-systeem%20en%20informatie.svg" download>les-8-systeem en informatie.svg</a>.</p>
+</div>
+<p class="bijschrift">De kaart geeft de betrokken systemen, personen en informatiestromen weer. De huidige overdrachten gebeuren manueel.</p>
+</div>
+
+<h2>Analyse van de zwakke plekken</h2>
+
+<p>Uit de systeemkaart en de gegevensmatrix blijkt dat informatie op verschillende plaatsen wordt bijgehouden, zonder actieve koppelingen tussen de systemen. Volgens Kevin gebeurt de uitwisseling volledig manueel. FieldPlan heeft wel een API, maar die wordt niet gebruikt. Het sociaal secretariaat biedt een exportfunctie en sinds kort ook een betalende API.</p>
+
+<p>De belangrijkste zwakke plekken hangen samen met de knelpunten uit les 6:</p>
+
+<ul>
+<li><strong>Gegevens worden op meerdere plaatsen bijgehouden (knelpunt 6).</strong> De naam komt in zeven systemen voor, het gsm-nummer in zes en functie en depot elk in vijf. De starter moet persoonsgegevens bovendien afzonderlijk aan HR, wagenpark en preventie bezorgen. Dat verhoogt de kans op dubbele invoer en verschillen tussen bestanden.</li>
+<li><strong>De communicatie verloopt via losse e-mails (knelpunten 1, 2 en 3).</strong> De standaardmail van HR bevat enkel naam, functie, depot en startdatum. Informatie zoals de benodigde rechten en een deadline ontbreekt. Daardoor krijgen IT, wagenpark en preventie niet noodzakelijk tijdig alle informatie die ze nodig hebben.</li>
+<li><strong>De gedeelde Excel-lijst is geen betrouwbaar statusoverzicht (knelpunten 7 en 8).</strong> De lijst heeft geen duidelijke eigenaar of toegangsbeheer. Statussen worden niet consequent bijgewerkt en iedereen kan wijzigingen aanbrengen. Daardoor is het moeilijk om te zien of alle voorbereidingen voor de eerste werkdag afgerond zijn.</li>
+<li><strong>Benodigde toegangsrechten zijn niet vooraf vastgelegd (knelpunt 3).</strong> IT vraagt de rechten voor FieldPlan en ERP telkens opnieuw aan de teamleider, hoewel die voor techniekers doorgaans dezelfde zijn. De informatie wordt dus niet centraal beheerd en de overdracht veroorzaakt extra wachttijd.</li>
+<li><strong>De VCA-inschrijving staat los van de rest (knelpunt 5).</strong> Preventie schrijft de starter in via de website van de opleidingspartner, nadat HR de standaardmail heeft gestuurd en de starter het formulier heeft ingevuld. Er is geen koppeling tussen de startdatum en de sessiedatum, dus niemand ziet vooraf welke sessie bij welke starter past.</li>
+<li><strong>Ook de contractoverdracht is afhankelijk van een manuele stap (knelpunt 4).</strong> Het ondertekende contract wordt op papier naar HR gebracht. Er is geen afgesproken termijn of alternatieve overdrachtswijze, waardoor het document dagen onderweg kan zijn.</li>
+</ul>
+
+<p>Niet elk knelpunt is uitsluitend een IT-probleem. Vooral het ontbreken van een duidelijke eigenaar en een controlemoment (knelpunt 8) is organisatorisch. De versnipperde informatie en het gebrek aan een actueel overzicht maken het wel moeilijker om dat probleem op te vangen.</p>
+
+<h2>Conclusie</h2>
+
+<p>Het onthaalproces steunt op verschillende losse systemen en manuele overdrachten. Er zijn geen actieve koppelingen die gegevens automatisch doorgeven. De grootste risico's zitten daarom niet alleen in de gebruikte toepassingen, maar vooral in de manier waarop informatie wordt verzameld, gedeeld en opgevolgd. Vooral de herhaalde invoer van persoonsgegevens, de onvolledige e-mails en de verouderde Excel-statussen maken het moeilijk om te garanderen dat alles klaarstaat op de eerste werkdag.</p>
+
+</section>
+
+<div class="voet">
+<span><strong>Vorige:</strong> <a href="les-7.html">Les 7</a></span>
+<span><strong>Volgende:</strong> <a href="les-9.html">Les 9</a></span>
+</div>
+
+</div>
+<script>
+(function(){var img=document.getElementById('bpmn-img'),bt=document.querySelectorAll('.zoom button');
+function zet(z){var w=img.naturalWidth||4592;img.style.width=z==='passend'?'100%':Math.round(w*parseFloat(z))+'px';
+bt.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.zoom===z?'true':'false')})}
+bt.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.zoom)})});})();
+</script>
+</body>
+</html>

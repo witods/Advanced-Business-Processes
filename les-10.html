@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les 10 · Dossier Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+<style>
+.zoom{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 10px;font-size:15px}
+.zoom button{font:inherit;padding:5px 12px;border:1px solid var(--rand);border-radius:8px;background:#fff;color:var(--basis);cursor:pointer}
+.zoom button[aria-pressed="true"]{background:var(--basis);border-color:var(--basis);color:#fff}
+.zoom button:focus-visible,.venster:focus-visible{outline:3px solid var(--goud);outline-offset:2px}
+.venster{overflow:auto;max-height:70vh;background:#fff;border:1px solid var(--rand);border-radius:8px}
+.venster img{display:block;width:100%;height:auto;max-width:none}
+.ontbreekt{display:none;margin:0;padding:14px;font-size:15px;color:var(--grijs)}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes · Les 10 van 12</p>
+<h1>Het nieuwe proces ontwerpen en kiezen</h1>
+<p class="sub">Welke verbeteringen kies ik, en wat levert het nieuwe proces op?</p>
+</div>
+
+<section class="les">
+
+<h2>De kansenkaart getoetst aan de ontwerpprincipes</h2>
+
+<p>Mijn kansenkaart uit les 9 behandelt de knelpunten 1 (tablet en bestelwagen), 2 (standaardmail), 5 (VCA) en 8 (niemand bewaakt het geheel). Ik toetste ze aan de zeven ontwerpprincipes van de les en zocht wat ontbreekt.</p>
+
+<div class="tabel"><table>
+<thead><tr><th>Ontwerpprincipe</th><th>Zit het in de kansenkaart van les 9?</th><th>Wat ik aanvul</th></tr></thead>
+<tbody>
+<tr><td>Eén eigenaar over de afdelingen heen</td><td>Ja: een proceseigenaar volgt het overzicht op.</td><td>De HR-manager krijgt die rol (zij heeft veel belang en veel invloed in mijn stakeholdermatrix).</td></tr>
+<tr><td>Zo vroeg mogelijk starten</td><td>Ja, maar de trigger lag bij het contract bij HR.</td><td>De trigger wordt de bevestiging van de startdatum. Het contract (knelpunt 4) volgt daaruit en bepaalt niet meer wanneer de rest start.</td></tr>
+<tr><td>Gegevens één keer invoeren</td><td>Deels: een digitaal formulier.</td><td>De teamleider vult het formulier in en de starter geeft zijn gegevens één keer door (knelpunt 6). Een koppeling met het sociaal secretariaat (API) bewaar ik voor fase 2.</td></tr>
+<tr><td>Parallel werken</td><td>Ja: de workflow start alle taken tegelijk.</td><td>Niets.</td></tr>
+<tr><td>Minder overdrachten</td><td>Deels.</td><td>E-handtekening: het papieren contract, dat bij Dirk dagen in de wagen lag, valt weg (knelpunt 4).</td></tr>
+<tr><td>Uitzonderingen apart behandelen</td><td>Nee.</td><td>Een aparte route als er geen plaats meer is in een VCA-sessie, als er geen ingerichte wagen vrij is, of als een controle een achterstand toont.</td></tr>
+<tr><td>Status zichtbaar maken</td><td>Ja: een overzicht.</td><td>Het statusoverzicht vervangt de Excel-lijst (knelpunt 7).</td></tr>
+</tbody></table></div>
+
+<h2>Opties en scoremodel</h2>
+
+<p>Uit de toetsing en uit de prijzen van de directie (fragment 10) komen negen opties. Twee ervan vallen af nog voor ik score, omdat ze een harde randvoorwaarde schenden.</p>
+
+<div class="tabel"><table>
+<thead><tr><th>Optie</th><th>Wat</th><th>Knelpunt</th><th>Kost</th><th>Besluit</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>Proceseigenaar, startsignaal bij de bevestiging van de startdatum en afspraken met termijnen</td><td>1, 2, 5, 8</td><td>Geen</td><td>Scoren</td></tr>
+<tr><td>B</td><td>Onboardingworkflow in Microsoft Forms en Power Automate, gebouwd met een externe partner</td><td>1, 2, 5, 8</td><td>€ 6.800 tot € 10.200 eenmalig</td><td>Scoren</td></tr>
+<tr><td>C</td><td>E-handtekening voor contracten</td><td>4</td><td>€ 180 per jaar</td><td>Scoren</td></tr>
+<tr><td>D</td><td>FieldPlan API: accounts en rechten automatisch</td><td>3</td><td>Inbegrepen</td><td>Scoren</td></tr>
+<tr><td>E</td><td>API van het sociaal secretariaat</td><td>2, 6</td><td>€ 1.800 per jaar</td><td>Scoren</td></tr>
+<tr><td>F</td><td>Extra VCA-sessies (om de twee weken) en vroeger inschrijven</td><td>5</td><td>± € 4.900 per jaar</td><td>Scoren</td></tr>
+<tr><td>G</td><td>AI-assistent op eigen documenten</td><td>Onthaal</td><td>± € 360 per jaar</td><td>Scoren</td></tr>
+<tr><td>H</td><td>Twee extra ingerichte reservewagens</td><td>1</td><td>€ 26.400 per jaar</td><td>Valt af: het terugkerende budget is € 12.000</td></tr>
+<tr><td>I</td><td>PeopleFlow AI Suite</td><td>Breed</td><td>€ 28.000 eenmalig en € 35.280 per jaar</td><td>Valt af: € 63.280 in het eerste jaar, en 6 tot 9 maanden implementatie tegenover maart</td></tr>
+</tbody></table></div>
+
+<h3>Criteria en gewichten</h3>
+
+<div class="tabel"><table>
+<thead><tr><th>Criterium</th><th>Gewicht</th><th>Waarom</th></tr></thead>
+<tbody>
+<tr><td>Effect op de werkdagen tot eerste opdracht</td><td>35%</td><td>Dit is de KPI waar de CEO op stuurt (les 7). Een optie die de grote oorzaken aanpakt (VCA 56% van de verloren dagen, bestelwagen 25%, tablet of FieldPlan 12%) scoort hoog.</td></tr>
+<tr><td>Haalbaarheid vóór maart</td><td>20%</td><td>Twaalf techniekers starten in maart en Kevin heeft ongeveer één dag per week.</td></tr>
+<tr><td>Kost</td><td>15%</td><td>Het eenmalige budget is € 40.000 en het terugkerende € 12.000 per jaar.</td></tr>
+<tr><td>Geen extra werk voor teamleiders</td><td>15%</td><td>Randvoorwaarde van de directie. Teamleiders kunnen een systeem tegenhouden door het niet in te vullen.</td></tr>
+<tr><td>Risico en GDPR (hoog = laag risico)</td><td>15%</td><td>Personeelsgegevens en de afhankelijkheid van Kevin en van de kwaliteit van de documenten.</td></tr>
+</tbody></table></div>
+
+<h3>Scores</h3>
+
+<p>De scores liggen tussen 1 en 10, hoger is beter. Voor kost en risico betekent hoog dus een lage kost en een laag risico. Het zijn mijn inschattingen op basis van de lessen 6 en 7 en van fragment 10, geen meetwaarden. De berekening staat in <a href="les-10-scoremodel.xlsx" download>les-10-scoremodel.xlsx</a>, met de gewichten als invoer, zodat een ander ze kan aanpassen.</p>
+
+<div class="tabel"><table>
+<thead><tr><th>Criterium</th><th>Gewicht</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead>
+<tbody>
+<tr><td>Effect</td><td>35%</td><td>7</td><td>9</td><td>5</td><td>4</td><td>3</td><td>6</td><td>2</td></tr>
+<tr><td>Haalbaarheid vóór maart</td><td>20%</td><td>9</td><td>6</td><td>7</td><td>5</td><td>4</td><td>9</td><td>5</td></tr>
+<tr><td>Kost</td><td>15%</td><td>10</td><td>7</td><td>10</td><td>9</td><td>7</td><td>5</td><td>9</td></tr>
+<tr><td>Geen extra werk voor teamleiders</td><td>15%</td><td>5</td><td>6</td><td>9</td><td>8</td><td>6</td><td>6</td><td>6</td></tr>
+<tr><td>Risico en GDPR</td><td>15%</td><td>8</td><td>6</td><td>6</td><td>7</td><td>5</td><td>9</td><td>4</td></tr>
+<tr><td><strong>Gewogen totaal</strong></td><td>100%</td><td><strong>7,7</strong></td><td><strong>7,2</strong></td><td><strong>6,9</strong></td><td><strong>6,0</strong></td><td><strong>4,55</strong></td><td><strong>6,9</strong></td><td><strong>4,55</strong></td></tr>
+</tbody></table></div>
+
+<p>Optie A scoort het hoogst, want ze kost niets en is meteen klaar, maar op zichzelf werkt ze niet: zonder opvolging blijven afspraken liggen. Optie B maakt A afdwingbaar met taken, deadlines en een statusoverzicht, en komt tweede. C en F staan gelijk op 6,9. De opties D, E en G krijgen minder dan 6,1 en ik laat ze buiten fase 1. Bij gelijke gewichten blijft A eerste, maar dan komt C (7,4) vóór F (7,0) en B (6,8). De opties vormen bovendien een pakket en geen alternatieven voor elkaar.</p>
+
+<h3>Mijn keuze voor fase 1: A, B, C en F</h3>
+
+<div class="tabel"><table>
+<thead><tr><th>Optie in het pakket</th><th>Eenmalig</th><th>Terugkerend per jaar</th></tr></thead>
+<tbody>
+<tr><td>A. Proceseigenaar en afspraken</td><td>€ 0</td><td>€ 0</td></tr>
+<tr><td>B. Onboardingworkflow</td><td>€ 6.800 tot € 10.200</td><td>€ 0 (licenties zitten in Microsoft 365)</td></tr>
+<tr><td>C. E-handtekening</td><td>€ 0</td><td>€ 180</td></tr>
+<tr><td>F. Extra VCA-sessies</td><td>€ 0</td><td>± € 4.900 (14 extra sessies aan € 350)</td></tr>
+<tr><td><strong>Totaal</strong></td><td><strong>€ 6.800 tot € 10.200</strong></td><td><strong>± € 5.080</strong></td></tr>
+<tr><td>Grens van de directie</td><td>€ 40.000</td><td>€ 12.000</td></tr>
+<tr><td>Ruimte onder de grens</td><td>€ 29.800 tot € 33.200</td><td>± € 6.920</td></tr>
+</tbody></table></div>
+
+<p>Het pakket blijft binnen beide grenzen. D (rechten automatisch via de FieldPlan API) en E (API van het sociaal secretariaat) schuiven naar fase 2. Kevin heeft tot maart ongeveer drie maanden aan één dag per week, en de workflow gaat voor. De AI-assistent (G) pas ik niet toe zolang de onthaalmap uit 2021 niet vernieuwd is, want ze neemt verouderde informatie over (les 9).</p>
+
+<h2>Het to-be proces</h2>
+
+<div class="boomkader" style="background:#fbfaf6;border:1px solid #d1d5db;border-radius:12px;padding:18px;margin:18px 0;overflow-x:auto">
+<p class="lbl" style="margin:0 0 12px;font-size:15px;font-weight:700;color:#4b5563">Figuur: het to-be onthaalproces van Klimaco in BPMN</p>
+<div class="zoom" role="group" aria-label="Zoom van het model">
+<button type="button" data-zoom="passend" aria-pressed="true">Passend</button>
+<button type="button" data-zoom="0.5" aria-pressed="false">50%</button>
+<button type="button" data-zoom="1" aria-pressed="false">100%</button>
+<a href="les-10-to-be.svg" target="_blank" rel="noopener">Open volledig model</a>
+</div>
+<div class="venster" tabindex="0" aria-label="To-be BPMN-model, scrollbaar">
+<img id="bpmn-img" src="les-10-to-be.svg" alt="To-be BPMN-model van het onthaalproces bij Klimaco met acht lanes: teamleader, starter, HR-manager als proceseigenaar, HR-medewerker, IT, wagenpark, preventie en planning. Het proces start bij de bevestiging van de startdatum, splitst in parallelle voorbereidingen, kent twee controlemomenten voor de start en eindigt bij zelfstandig inzetbaar." onerror="this.style.display='none';document.getElementById('ontbreekt').style.display='block'">
+<p id="ontbreekt" class="ontbreekt">De afbeelding kon niet geladen worden. Het bronbestand is wel beschikbaar: <a href="les-10-to-be.drawio" download>les-10-to-be.drawio</a>.</p>
+</div>
+<p class="bijschrift">Gebruikerstaken (persoon) en servicetaken (tandwiel) staan in de lane van wie verantwoordelijk is. Klok-events tonen waarop gewacht wordt. Bronbestand: <a href="les-10-to-be.drawio" download>les-10-to-be.drawio</a> (te openen in draw.io).</p>
+</div>
+
+<h3>Toelichting bij het model</h3>
+
+<p>Het proces start bij de bevestiging van de startdatum en niet bij het contract. De teamleider vult één formulier in. Daardoor krijgt de teamleider geen extra werk, want hij vult nu ook al het contractsjabloon in, en HR krijgt er niets bij. Het formulier start twee zaken tegelijk: het starterdossier met het statusoverzicht en het contract voor de e-handtekening. Een servicetaak maakt daarna de taken met deadlines voor HR, IT, wagenpark en preventie aan, en die lopen parallel:</p>
+<ul>
+<li><strong>IT</strong> bestelt de tablet meteen en wacht niet meer op de rechten. Account en rechten volgen een vast profiel per functie, zodat IT niets meer moet navragen (knelpunt 3).</li>
+<li><strong>Het wagenpark</strong> bestelt zo nodig meteen een ingerichte wagen. Het wachten van ongeveer drie weken begint daardoor weken vóór de startdatum.</li>
+<li><strong>Preventie</strong> schrijft de starter in voor de laatste sessie vóór de startdatum. Is daar geen plaats, dan beslist de proceseigenaar over een extra sessie of een sessie in huis (vanaf vier deelnemers).</li>
+<li><strong>De starter</strong> ondertekent het contract en geeft zijn gegevens één keer door. Daarna bestelt het wagenpark de tankkaart en registreert HR de medewerker bij het sociaal secretariaat.</li>
+</ul>
+<p>De HR-manager, als proceseigenaar, controleert twee keer. Tien werkdagen vóór de start kijkt ze of alle bestellingen en inschrijvingen er staan en of de leverdata de startdatum volgen, en zo niet, dan lost ze de uitzondering op. Eén werkdag vóór de start controleert ze of alles klaar is. Pas dan plant de planning de eerste opdracht, en het proces eindigt bij “zelfstandig inzetbaar”, zoals in mijn SIPOC van les 3.</p>
+
+<div class="kader goud">
+<p class="lbl">Wat mens, systeem en AI doen</p>
+<p>Drie taken doet een systeem: het aanmaken van het dossier met het statusoverzicht, het genereren van het contract met e-handtekening en het aanmaken van de taken met deadlines. Alle andere stappen doen mensen, elk in hun eigen lane. Er zit geen AI in het model. De AI-assistent kreeg een lage score, want ze weet niet wat in de nieuwe onthaalmap staat en ze lost geen van de grote oorzaken op.</p>
+</div>
+
+<h2>As-is tegenover to-be</h2>
+
+<p>De cijfers voor “nu” komen uit les 7. Voor de verwachte verbetering reken ik twee scenario’s uit met de 50 techniekers van het dossier. In scenario A lost het pakket de oorzaken VCA, tablet en bestelwagen op, want alle 13 starters met die hoofdoorzaak hadden meer dan drie weken tussen tekenen en start. In scenario B blijft de bestelwagen een probleem, want de levertijd van drie weken is een uitspraak van Marc en bij Yasmine duurde het ongeveer zes weken. In beide scenario’s gaan de verloren dagen van starters met een opgeloste hoofdoorzaak naar nul. De oorzaken “geen peter of meter” en “andere” blijven bestaan.</p>
+
+<div class="tabel"><table>
+<thead><tr><th>Indicator</th><th>Nu (as-is)</th><th>To-be, scenario A</th><th>To-be, scenario B</th></tr></thead>
+<tbody>
+<tr><td>Gemiddelde werkdagen tot eerste opdracht (doel 3)</td><td>11,2</td><td>3,6</td><td>5,7</td></tr>
+<tr><td>Verloren werkdagen per jaar (techniekers die bleven)</td><td>326</td><td>29</td><td>110</td></tr>
+<tr><td>Kost van die dagen aan € 650 omzet (€ 260 loon)</td><td>€ 211.900 (€ 84.760)</td><td>€ 18.850 (€ 7.540)</td><td>€ 71.500 (€ 28.600)</td></tr>
+<tr><td>Tablet op tijd (techniekers die minstens 7 dagen vóór de start bestellen)</td><td>43 van 50, werkelijk bij de huidige trigger (benadering)</td><td>50 van 50</td><td>50 van 50</td></tr>
+<tr><td>Bestelwagen minstens 21 dagen vóór de start besteld</td><td>18 van 50 hadden hem op dag één</td><td>45 van 50</td><td>niet opgelost</td></tr>
+<tr><td>VCA vóór de start (techniekers)</td><td>11 van 50</td><td>50 van 50, bij sessies om de twee weken</td><td>50 van 50</td></tr>
+<tr><td>Dagen tussen tekenen en contract bij HR</td><td>9,7 gemiddeld, 25 van de 72 starters 14 dagen of meer</td><td>Ontwerpdoel: tekenen binnen 3 werkdagen na het formulier (herinnering na 3 werkdagen)</td><td>idem</td></tr>
+<tr><td>Account op dag één</td><td>58% van de starters</td><td>Ontwerpdoel: 100% (taak met deadline)</td><td>idem</td></tr>
+<tr><td>Vroegtijdig vertrek binnen 3 maanden</td><td>9 van 72 (12,5%)</td><td>Niet te voorspellen</td><td>Niet te voorspellen</td></tr>
+<tr><td>Taken in het model</td><td>24</td><td>18, waarvan 3 automatisch</td><td>18</td></tr>
+<tr><td>Overdrachten (pijlen tussen twee lanes)</td><td>21 van 53</td><td>18 van 47</td><td>18 van 47</td></tr>
+<tr><td>Wachtmomenten (klok-events)</td><td>7, na elkaar op elkaars resultaat</td><td>6, parallel en vroeger gestart</td><td>6</td></tr>
+</tbody></table></div>
+
+<p>Het aantal taken daalt van 24 naar 18 en de overdrachten van 21 naar 18. Dat is weinig, want de winst zit niet in minder stappen. Ze zit in het moment waarop ze starten en in de controle op de startdatum: het wachten op de wagen, de tablet en de VCA begint nu weken vroeger en loopt tegelijk. Voor het tellen van overdrachten nam ik de pijlen tussen elementen in verschillende lanes, in beide modellen op dezelfde manier, en liet ik data-objecten weg.</p>
+
+<div class="kader goud">
+<p class="lbl">Conclusie</p>
+<p>Met het pakket A, B, C en F daalt het gemiddelde van 11,2 werkdagen tot de eerste opdracht naar tussen 3,6 en 5,7, tegenover een doel van 3. De verloren dagen dalen van 326 naar 29 tot 110 per jaar, en de kost ervan van € 211.900 naar € 18.850 tot € 71.500 aan omzet. Wat dat oplevert tegenover de kost van het pakket en na hoeveel tijd, werk ik uit in de business case van les 11.</p>
+</div>
+
+<h3>Aannames en beperkingen</h3>
+<ul>
+<li>De verbetering is een best case: de verloren dagen van een opgeloste hoofdoorzaak gaan naar nul. De hoofdoorzaak is de mening van de teamleider, één per starter. Bij 8 van de 19 VCA-gevallen ontbrak ook de wagen.</li>
+<li>De levertijd van drie weken voor de wagen komt van Marc. Klopt dat niet, dan geldt scenario B of slechter.</li>
+<li>Voor het tijdstip van bestellen gebruik ik de datum van het ondertekende contract. De startdatum is meestal eerder bevestigd, dus dit is voorzichtig.</li>
+<li>De VCA vóór de start is gesimuleerd met sessies om de twee weken en een inschrijftermijn van zeven dagen. Bij alleen maandelijkse sessies zijn dat er 36 van de 50. Het aantal extra sessies (14 per jaar) is mijn aanname.</li>
+<li>Of een VCA vóór de indiensttreding kan (vergoeding, verzekering) heb ik niet nagekeken. Ook wat extra sessies echt kosten, is niet aan Els gevraagd.</li>
+<li>Het idee dat de teamleider het formulier invult in plaats van het contractsjabloon moet ik met hen nog nagaan.</li>
+<li>De scores en gewichten zijn mijn inschatting. De cijfers zijn berekend over één jaar (september 2025 tot september 2026).</li>
+<li>De regels “ontwerpdoel” in de tabel zijn doelen van het ontwerp en geen schattingen uit de data. Het vroegtijdig vertrek kan ik niet voorspellen. Ik zag alleen een samenhang bij kleine aantallen: 6 van de 7 vertrokken techniekers hadden meer dan 12 werkdagen nodig, en niemand van de 14 techniekers met 8 werkdagen of minder.</li>
+</ul>
+
+</section>
+
+<div class="voet">
+<span><strong>Vorige:</strong> <a href="les-9.html">Les 9</a></span>
+<span><strong>Volgende:</strong> <a href="les-11.html">Les 11</a></span>
+</div>
+
+</div>
+<script>
+(function(){var img=document.getElementById('bpmn-img'),bt=document.querySelectorAll('.zoom button');
+function zet(z){var w=img.naturalWidth||4592;img.style.width=z==='passend'?'100%':Math.round(w*parseFloat(z))+'px';
+bt.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.zoom===z?'true':'false')})}
+bt.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.zoom)})});})();
+</script>

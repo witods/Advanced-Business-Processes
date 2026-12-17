@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les 7 · Dossier Advanced Business Processes</title>
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+<div class="pagina">
+
+<div class="hero">
+<p class="lbl">Advanced Business Processes · Les 7 van 12</p>
+<h1>Meten: KPI’s en de 80/20-regel</h1>
+<p class="sub">Hoe groot is het probleem, en wat kost het?</p>
+</div>
+
+<section class="les">
+
+<h2>KPI-boom</h2>
+
+<p>Ik vertrek van het doel van de CEO en splits dat op in indicatoren die ik uit klimaco_starters.csv kan meten: 72 starters, waarvan 50 techniekers.</p>
+
+<div class="boomkader">
+<p class="lbl">Figuur: KPI-boom van het doel van de CEO naar meetbare procesindicatoren</p>
+<svg viewBox="0 0 900 430" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" role="group" aria-label="KPI-boom van het doel van de CEO naar meetbare procesindicatoren">
+<g fill="none" stroke="#9ca3af" stroke-width="2">
+<path d="M210 275 H240 V180 H270"/><path d="M210 275 H240 V370 H270"/>
+<path d="M490 180 H520 V48 H550"/>
+<path d="M490 180 H520 V114 H550"/>
+<path d="M490 180 H520 V180 H550"/>
+<path d="M490 180 H520 V246 H550"/>
+<path d="M490 180 H520 V312 H550"/>
+</g>
+<rect x="10" y="220" width="200" height="110" rx="10" fill="#1b3a34" stroke="#1b3a34" stroke-width="2"/><text x="110.0" y="263" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Doel van de CEO</text><text x="110.0" y="279" font-size="14"  fill="#fff" text-anchor="middle">Nieuwe techniekers zijn</text><text x="110.0" y="295" font-size="14"  fill="#fff" text-anchor="middle">vanaf dag één inzetbaar</text>
+<rect x="270" y="140" width="220" height="80" rx="10" fill="#e9f0f6" stroke="#3d6a8f" stroke-width="2"/><text x="380.0" y="168" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">Snel een eerste opdracht</text><text x="380.0" y="184" font-size="13"  fill="#1f2937" text-anchor="middle">KPI: werkdagen tot eerste</text><text x="380.0" y="200" font-size="13"  fill="#1f2937" text-anchor="middle">opdracht, nu 11,2 (doel 3)</text>
+<rect x="270" y="330" width="220" height="80" rx="10" fill="#e9f0f6" stroke="#3d6a8f" stroke-width="2"/><text x="380.0" y="358" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">Starters blijven</text><text x="380.0" y="374" font-size="13"  fill="#1f2937" text-anchor="middle">KPI: vertrek binnen 3 maanden</text><text x="380.0" y="390" font-size="13"  fill="#1f2937" text-anchor="middle">9 van 72 (12,5%)</text>
+<rect x="550" y="20" width="340" height="56" rx="10" fill="#f5f7fa" stroke="#1b3a34" stroke-width="2"/><text x="720.0" y="52" font-size="13"  fill="#1f2937" text-anchor="middle">Account op dag één: 58% (72 starters)</text>
+<rect x="550" y="86" width="340" height="56" rx="10" fill="#f5f7fa" stroke="#1b3a34" stroke-width="2"/><text x="720.0" y="118" font-size="13"  fill="#1f2937" text-anchor="middle">Toestel op dag één: 42% (72 starters)</text>
+<rect x="550" y="152" width="340" height="56" rx="10" fill="#f5f7fa" stroke="#1b3a34" stroke-width="2"/><text x="720.0" y="184" font-size="13"  fill="#1f2937" text-anchor="middle">Bestelwagen op dag één: 36% (50 techniekers)</text>
+<rect x="550" y="218" width="340" height="56" rx="10" fill="#f5f7fa" stroke="#1b3a34" stroke-width="2"/><text x="720.0" y="250" font-size="13"  fill="#1f2937" text-anchor="middle">VCA vóór de start: 22% (50 techniekers)</text>
+<rect x="550" y="284" width="340" height="56" rx="10" fill="#f5f7fa" stroke="#1b3a34" stroke-width="2"/><text x="720.0" y="316" font-size="13"  fill="#1f2937" text-anchor="middle">Contract bij HR: gemiddeld 9,7 dagen na tekenen</text>
+</svg>
+<p class="bijschrift">De werkdagen tot de eerste opdracht zijn het gemiddelde van de 50 techniekers. Slechts 1 van hen haalt het doel van 3 werkdagen. Het contract is een aparte indicator, want het bepaalt hoe vroeg de rest kan starten.</p>
+</div>
+
+<h2>Pareto-analyse</h2>
+
+<p>Per technieker telde ik de werkdagen boven het doel van 3 tot de eerste eigen opdracht. Samen zijn dat 408 verloren productieve dagen. Ik ken ze toe aan de hoofdoorzaak die de teamleider noemde.</p>
+
+<div class="boomkader">
+<p class="lbl">Figuur: verloren werkdagen per hoofdoorzaak (Pareto)</p>
+<svg viewBox="0 0 900 400" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" role="group" aria-label="Pareto-diagram van verloren werkdagen per hoofdoorzaak">
+<line x1="70" y1="320" x2="830" y2="320" stroke="#e5e7eb"/><text x="62" y="324" font-size="12" fill="#4b5563" text-anchor="end">0</text>
+<line x1="70" y1="264" x2="830" y2="264" stroke="#e5e7eb"/><text x="62" y="268" font-size="12" fill="#4b5563" text-anchor="end">50</text>
+<line x1="70" y1="208" x2="830" y2="208" stroke="#e5e7eb"/><text x="62" y="212" font-size="12" fill="#4b5563" text-anchor="end">100</text>
+<line x1="70" y1="152" x2="830" y2="152" stroke="#e5e7eb"/><text x="62" y="156" font-size="12" fill="#4b5563" text-anchor="end">150</text>
+<line x1="70" y1="96" x2="830" y2="96" stroke="#e5e7eb"/><text x="62" y="100" font-size="12" fill="#4b5563" text-anchor="end">200</text>
+<line x1="70" y1="40" x2="830" y2="40" stroke="#e5e7eb"/><text x="62" y="44" font-size="12" fill="#4b5563" text-anchor="end">250</text>
+<text x="838" y="324" font-size="12" fill="#4b5563">0%</text>
+<text x="838" y="268" font-size="12" fill="#4b5563">20%</text>
+<text x="838" y="212" font-size="12" fill="#4b5563">40%</text>
+<text x="838" y="156" font-size="12" fill="#4b5563">60%</text>
+<text x="838" y="100" font-size="12" fill="#4b5563">80%</text>
+<text x="838" y="44" font-size="12" fill="#4b5563">100%</text>
+<line x1="70" y1="96" x2="830" y2="96" stroke="#b8862b" stroke-dasharray="6 5" stroke-width="2"/><text x="76" y="90" font-size="12" fill="#7d5a14">80%</text>
+<rect x="106" y="66" width="80" height="254" rx="4" fill="#1b3a34"/><text x="146" y="60" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">227</text>
+<text x="146" y="340" font-size="12.5" fill="#1f2937" text-anchor="middle">VCA nog niet</text><text x="146" y="356" font-size="12.5" fill="#1f2937" text-anchor="middle">gevolgd</text>
+<rect x="258" y="204" width="80" height="116" rx="4" fill="#1b3a34"/><text x="298" y="198" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">104</text>
+<text x="298" y="340" font-size="12.5" fill="#1f2937" text-anchor="middle">Geen</text><text x="298" y="356" font-size="12.5" fill="#1f2937" text-anchor="middle">bestelwagen</text>
+<rect x="410" y="266" width="80" height="54" rx="4" fill="#1b3a34"/><text x="450" y="260" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">48</text>
+<text x="450" y="340" font-size="12.5" fill="#1f2937" text-anchor="middle">Geen toegang tot</text><text x="450" y="356" font-size="12.5" fill="#1f2937" text-anchor="middle">FieldPlan of tablet</text>
+<rect x="562" y="296" width="80" height="24" rx="4" fill="#1b3a34"/><text x="602" y="290" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">21</text>
+<text x="602" y="340" font-size="12.5" fill="#1f2937" text-anchor="middle">Geen peter</text><text x="602" y="356" font-size="12.5" fill="#1f2937" text-anchor="middle">of meter</text>
+<rect x="714" y="311" width="80" height="9" rx="4" fill="#1b3a34"/><text x="754" y="305" font-size="13" font-weight="700" fill="#1f2937" text-anchor="middle">8</text>
+<text x="754" y="340" font-size="12.5" fill="#1f2937" text-anchor="middle">Andere</text><text x="754" y="356" font-size="12.5" fill="#1f2937" text-anchor="middle"></text>
+<polyline fill="none" stroke="#b8862b" stroke-width="3" points="146,164 298,93 450,60 602,45 754,40"/>
+<circle cx="146" cy="164" r="5" fill="#b8862b"/><text x="154" y="155" font-size="12" font-weight="700" fill="#7d5a14">55,6%</text>
+<circle cx="298" cy="93" r="5" fill="#b8862b"/><text x="306" y="84" font-size="12" font-weight="700" fill="#7d5a14">81,1%</text>
+<circle cx="450" cy="60" r="5" fill="#b8862b"/><text x="458" y="51" font-size="12" font-weight="700" fill="#7d5a14">92,9%</text>
+<circle cx="602" cy="45" r="5" fill="#b8862b"/><text x="610" y="36" font-size="12" font-weight="700" fill="#7d5a14">98,0%</text>
+<circle cx="754" cy="40" r="5" fill="#b8862b"/><text x="762" y="31" font-size="12" font-weight="700" fill="#7d5a14">100,0%</text>
+<text x="70" y="24" font-size="12" fill="#4b5563">Verloren werkdagen (staven)</text><text x="830" y="24" font-size="12" fill="#4b5563" text-anchor="end">Cumulatief aandeel (lijn)</text></svg>
+<p class="bijschrift">Bron: klimaco_starters.csv, berekening in klimaco-berekeningen.xlsx (blad Pareto).</p>
+</div>
+
+<p>De VCA-opleiding veroorzaakt 227 van de 408 dagen (56%). Met de bestelwagen komt dat op 81%, en met de toegang tot FieldPlan of tablet op 93%. Die drie oorzaken zijn dus mijn prioriteiten.</p>
+
+<h2>Kost van de top drie knelpunten</h2>
+
+<div class="tabel"><table>
+<thead><tr><th>Knelpunt (hoofdoorzaak)</th><th>Knelpunt uit les 6</th><th>Verloren dagen</th><th>Kost aan € 650 omzet</th><th>Kost aan € 260 loon</th></tr></thead>
+<tbody>
+<tr><td>VCA-opleiding nog niet gevolgd</td><td>5</td><td>168</td><td>€ 109.200</td><td>€ 43.680</td></tr>
+<tr><td>Geen bestelwagen</td><td>1</td><td>81</td><td>€ 52.650</td><td>€ 21.060</td></tr>
+<tr><td>Geen toegang tot FieldPlan of tablet</td><td>1</td><td>48</td><td>€ 31.200</td><td>€ 12.480</td></tr>
+<tr><td>Overige oorzaken (peter of meter, andere)</td><td></td><td>29</td><td>€ 18.850</td><td>€ 7.540</td></tr>
+<tr><td><strong>Totaal vertraging</strong></td><td></td><td><strong>326</strong></td><td><strong>€ 211.900</strong></td><td><strong>€ 84.760</strong></td></tr>
+<tr><td>Vroegtijdig vertrek (9 × € 9.000)</td><td></td><td>9 vertrekken</td><td>€ 81.000</td><td>€ 81.000</td></tr>
+<tr><td><strong>Totaal</strong></td><td></td><td></td><td><strong>€ 292.900</strong></td><td><strong>€ 165.760</strong></td></tr>
+</tbody></table></div>
+
+<p>De kosttabel laat de 82 dagen van de 7 vertrokken techniekers weg, want de € 9.000 per vertrek bevat al verloren tijd. De Pareto telt wel alle 408 dagen. Alle dagen aan € 650 zou € 265.200 geven, met een mogelijke overlap van € 53.300.</p>
+
+<h3>Aannames</h3>
+<ul>
+<li>Een verloren dag is een werkdag boven het doel van 3 tot de eerste opdracht, per technieker niet lager dan nul.</li>
+<li>De hoofdoorzaak is de mening van de teamleider, één per starter, en ik reken alle verloren dagen naar die oorzaak. Bij 8 van de 19 VCA-gevallen ontbrak ook de wagen.</li>
+<li>Het hoofdcijfer is de gemiste omzet van € 650 per dag. De loonkost van € 260 is de laagste schatting.</li>
+<li>De 72 starters van september 2025 tot september 2026 gelden als jaarcijfer.</li>
+<li>Het vertrek reken ik niet aan één knelpunt toe. 6 van de 7 vertrokken techniekers hadden meer dan 12 werkdagen nodig, en niemand van de 14 techniekers met 8 werkdagen of minder vertrok. Dat is een samenhang bij kleine aantallen en geen bewezen oorzaak.</li>
+<li>De mails-steekproef van 10 starters gebruik ik niet. Voor de kost van het contract (knelpunt 4) is er geen cijfer, dus daar reken ik geen euro’s uit.</li>
+</ul>
+<p>Alle cijfers zijn nakijkbaar in <a href="klimaco-berekeningen.xlsx" download>klimaco-berekeningen.xlsx</a>, met formules en de aannames op een apart blad.</p>
+
+<div class="kader goud">
+<p class="lbl">Conclusie: waar zit de grootste winst?</p>
+<p><strong>Bij de VCA-opleiding.</strong> Ze veroorzaakt 56% van de verloren dagen en kost ongeveer € 109.000 per jaar aan gemiste omzet. Bestelwagen en tablet of FieldPlan samen zijn goed voor nog eens € 84.000. De vertraging kost in totaal ongeveer € 212.000 en het vroegtijdig vertrek € 81.000, samen € 292.900 per jaar. In les 6 koos ik knelpunten 1, 4 en 5 als belangrijkste. De data zegt dat knelpunt 5, de VCA, het grootst is. Het contract (gemiddeld 9,7 dagen tot HR, 25 van de 72 starters 14 dagen of meer) zit niet in de Pareto, maar bepaalt hoe vroeg de VCA, de wagen en het toestel kunnen starten.</p>
+</div>
+
+</section>
+
+<div class="voet">
+<span><strong>Vorige:</strong> <a href="les-6.html">Les 6</a></span>
+<span><strong>Volgende:</strong> <a href="les-8.html">Les 8</a></span>
+</div>
+
+</div>
+</body>
+</html>
